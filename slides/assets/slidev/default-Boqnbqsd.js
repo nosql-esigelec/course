@@ -1,0 +1,1 @@
+import{B as e,L as r,y as n}from"../modules/shiki-CidPRYwc.js";import{t}from"../_plugin-vue_export-helper-BDNMzG2s.js";var i={},a={class:`slidev-layout default`},o=t(i,[[`render`,function(t,i){return r(),n(`div`,a,[e(t.$slots,`default`)])}]]);export{o as t};
